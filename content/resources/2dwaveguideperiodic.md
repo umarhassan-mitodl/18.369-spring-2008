@@ -5,8 +5,6 @@ description: Supporting file for Problem Set 2, on the variational theorem, 2d w
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/288863ed669015d30c9b8a499daa42e0_2dwaveguideperiodic.ctl
 file_size: 2098
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

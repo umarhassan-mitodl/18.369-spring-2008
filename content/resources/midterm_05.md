@@ -5,8 +5,6 @@ description: Midterm exam on 2d metallic electromagnetic cavities, reflected and
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/fb5e78a049f1c863d2781f3bd64d35e3_midterm_05.pdf
 file_size: 637841
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

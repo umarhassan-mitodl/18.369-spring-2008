@@ -4,8 +4,6 @@ description: Problem set on mathematical methods in nanophotonics.
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/9f4ffe0490896498cc34918224f6b9d5_pset5.pdf
 file_size: 641883
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

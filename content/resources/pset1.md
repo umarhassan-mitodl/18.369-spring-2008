@@ -5,8 +5,6 @@ description: Problem set on adjoints and operators, completeness, Maxwell eigenp
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/3e5b72d621acc22ee35281fdaae8937d_pset1.pdf
 file_size: 529914
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

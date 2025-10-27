@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides the midterm exams for the 2005, 2007, and 2008
   versions of the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Exams
 ocw_type: CourseSection

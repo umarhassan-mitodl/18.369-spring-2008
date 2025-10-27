@@ -7,8 +7,6 @@ description: Lecture notes intended as a brief introduction to the theory and pr
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/70693bac6c1ff1560068017c0aeb41a7_pml.pdf
 file_size: 425365
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

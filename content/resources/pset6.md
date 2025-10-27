@@ -5,8 +5,6 @@ description: Problem set on Brillouin zones and band diagrams, line-defect modes
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/0836c520d805e5224991632a0f824b41_pset6.pdf
 file_size: 520638
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

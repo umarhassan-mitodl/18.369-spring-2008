@@ -3,8 +3,6 @@ content_type: page
 description: This syllabus section provides the course description and information
   on course meeting times, prerequisites, texts, homework, exams, student project,
   grading, and the course calendar.
-hide_download: true
-hide_download_original: null
 learning_resource_types: []
 ocw_type: CourseSection
 title: Syllabus
@@ -38,7 +36,7 @@ Texts
 -----
 
 Joannopoulos, John D., Steven G. Johnson, Robert D. Meade, and Joshua N. Winn. _Photonic Crystals: Molding the Flow of Light_. Princeton, NJ: Princeton University Press, 2008. ISBN: 9780691124568.  
-This book is at an undergraduate level, and 18.369 is somewhat more advanced, but the book should provide a useful foundation. You can [read the book online](http://ab-initio.mit.edu/book/).
+This book is at an undergraduate level, and 18.369 is somewhat more advanced, but the book should provide a useful foundation. You can {{% resource_link "1a9ef677-f55d-4f26-b0d5-70cd0dac92e1" "read the book online" %}}.
 
 Useful (but not required) books for this course:
 

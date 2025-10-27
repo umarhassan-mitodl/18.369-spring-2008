@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provides information on software tools used in the course.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Tools
 ocw_type: CourseSection
@@ -23,7 +21,7 @@ The MPB package is a free program for computing the band structures (dispersion 
 
 This program computes definite-frequency eigenstates of Maxwell's equations in periodic dielectric structures for arbitrary wavevectors, using fully-vectorial and three-dimensional methods. It is especially designed for the study of photonic crystals (a.k.a. photonic band-gap materials), but is also applicable to many other problems in optics, such as waveguides and resonator systems. (For example, it can solve for the modes of waveguides with arbitrary cross-sections.)
 
-For more information on MPB, see the [MPB home page](http://ab-initio.mit.edu/wiki/index.php/MIT_Photonic_Bands) and the [MPB manual](http://ab-initio.mit.edu/wiki/index.php/MPB_manual). Hopefully, you shouldn't need to know much Scheme (just think of it as a file format with lots of parentheses), but see these [Guile and Scheme links](http://ab-initio.mit.edu/wiki/index.php/Guile_and_Scheme_links) (GNU Guile is the Scheme implementation used in MPB).
+For more information on MPB, see the {{% resource_link "187876a8-3de7-4ad4-9ef3-7f4a9a9d98f0" "MPB home page" %}} and the {{% resource_link "a3663c26-a796-4377-bb2c-77e15d5b334b" "MPB manual" %}}. Hopefully, you shouldn't need to know much Scheme (just think of it as a file format with lots of parentheses), but see these {{% resource_link "b40c6a38-0c6b-4048-a198-ffe088023302" "Guile and Scheme links" %}} (GNU Guile is the Scheme implementation used in MPB).
 
 For additional help on the use of MPB, read the MPB Demo ({{% resource_link c48b4a8d-bd31-4f30-f769-481ed1e57ff2 "PDF" %}})
 
@@ -35,10 +33,10 @@ Harminv is a free program (and accompanying library) to solve the problem of har
 
 You can use the harminv program to compute resonant frequencies and loss rates from time-domain simulation, using filter-diagonalization methods (FDM) in the Fourier basis as discussed in Lecture 18.
 
-See [harminv](http://ab-initio.mit.edu/wiki/index.php/Harminv) for more information and to download this program.
+See {{% resource_link "f94a895d-3ec3-4719-b512-6de7ab1039a5" "harminv" %}} for more information and to download this program.
 
 ### Meep
 
 Meep is a free finite-difference time-domain (FDTD) simulation software package developed at MIT to model electromagnetic systems.
 
-To download Meep and for additional information, see the [Meep Web site](http://ab-initio.mit.edu/wiki/index.php/Meep).
+To download Meep and for additional information, see the {{% resource_link "f2f4a2ed-3a0f-46c0-b853-18ff4bdd8fab" "Meep Web site" %}}.

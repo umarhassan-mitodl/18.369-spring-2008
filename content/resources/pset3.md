@@ -5,8 +5,6 @@ description: Problem set on perturbation theory, band gaps in MPB, space group o
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/13018fc7dc218aa459032b11dbf17ab7_pset3.pdf
 file_size: 506818
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

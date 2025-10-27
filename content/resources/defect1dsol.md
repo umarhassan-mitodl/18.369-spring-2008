@@ -6,8 +6,6 @@ description: Supporting file for Problem Set 4, on on group velocity and materia
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/9b91b1cf9c2c2f69c2c80141d6d7ae7c_defect1dsol.ctl
 file_size: 4423
 file_type: text/plain
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides problem sets handed out during the noted lecture
   sessions.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 ocw_type: CourseSection

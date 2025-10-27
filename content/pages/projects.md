@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides information on the assigned course project along
   with titles and brief descriptions of final projects submitted by students.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 ocw_type: CourseSection

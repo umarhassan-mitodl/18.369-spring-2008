@@ -4,8 +4,6 @@ description: Lecture notes on coordinate transformation and invariance in electr
 file: /courses/18-369-mathematical-methods-in-nanophotonics-spring-2008/2963f0bbd1bf3aee9a836efd7440d2c3_coord_transf.pdf
 file_size: 153517
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
